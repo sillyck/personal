@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-11-09",
+  "actualitzat": "2026-11-16",
   "mercadona": {
     "salmo": {
       "preu": 10.95,
@@ -58,7 +58,7 @@
       "producte": "Pimiento verde freír"
     },
     "carbasso": {
-      "preu": 1.4,
+      "preu": 1.9,
       "unitat": "kg",
       "producte": "Calabacín verde"
     },
@@ -87,48 +87,32 @@
     "sindria": null
   },
   "dates": {
-    "mercadona": "2026-11-09",
-    "aldi": "2026-11-09",
-    "bonarea": "2026-11-09",
-    "esclat": "2026-11-09"
+    "mercadona": "2026-11-16",
+    "aldi": "2026-11-16",
+    "bonarea": "2026-11-16",
+    "esclat": "2026-11-16"
   },
   "aldi": {
     "salmo": null,
     "llenguado": null,
     "lluc": null,
     "rap": null,
-    "pollastre": {
-      "preu": 5.55,
-      "unitat": "kg",
-      "producte": "Pechuga de pollo formato familiar"
-    },
-    "hamburguesa_vedella": {
-      "preu": 16.3,
-      "unitat": "kg",
-      "producte": "Burger meat de vacuno angus"
-    },
-    "hamburguesa_pollastre": {
-      "preu": 6.94,
-      "unitat": "kg",
-      "producte": "Hamburguesa de pollo"
-    },
+    "pollastre": null,
+    "hamburguesa_vedella": null,
+    "hamburguesa_pollastre": null,
     "tomaquet_pera": null,
     "tomaquet_cherry": null,
     "enciam_iceberg": null,
     "pebrot_vermell": null,
     "pebrot_verd": null,
     "carbasso": null,
-    "pastanaga": {
-      "preu": 0.89,
-      "unitat": "kg",
-      "producte": "Zanahoria"
-    },
+    "pastanaga": null,
     "platan": null,
     "kiwi": null,
     "taronja": {
-      "preu": 1.15,
+      "preu": 0.95,
       "unitat": "kg",
-      "producte": "Naranjas"
+      "producte": "Naranja"
     },
     "maduixa": null,
     "pressec": null,
@@ -140,22 +124,22 @@
     "lluc": null,
     "rap": null,
     "pollastre": {
-      "preu": 6.55,
+      "preu": 6.45,
       "unitat": "kg",
       "producte": "Pechuga de pollo amarillo entera"
     },
     "hamburguesa_vedella": {
-      "preu": 11.71,
+      "preu": 11.79,
       "unitat": "kg",
       "producte": "Hamburguesa extra de ternera 2 u."
     },
     "hamburguesa_pollastre": {
-      "preu": 7.48,
+      "preu": 7.42,
       "unitat": "kg",
       "producte": "Hamburguesa extra de pollo 4 u."
     },
     "tomaquet_pera": {
-      "preu": 5.1,
+      "preu": 3.79,
       "unitat": "kg",
       "producte": "Tomate pera"
     },
@@ -215,14 +199,14 @@
       "producte": "FROYA Salmó Mid Loin"
     },
     "llenguado": {
-      "preu": 29.99,
+      "preu": 25.99,
       "unitat": "kg",
-      "producte": "Llenguado europeu gros"
+      "producte": "Llenguado europeu"
     },
     "lluc": {
-      "preu": 18.45,
+      "preu": 16.61,
       "unitat": "kg",
-      "producte": "Filet de lluç del cap arrebossat"
+      "producte": "Mini hamburguesa de Lluç"
     },
     "rap": {
       "preu": 16.99,
@@ -250,9 +234,9 @@
     },
     "pebrot_verd": null,
     "carbasso": {
-      "preu": 4.98,
+      "preu": 4.15,
       "unitat": "kg",
-      "producte": "CRÜ Carbassó Km0 en cinta de 400 g"
+      "producte": "Carbassó ecològic en safata de 600 g"
     },
     "pastanaga": null,
     "platan": {
@@ -262,7 +246,7 @@
     },
     "kiwi": null,
     "taronja": {
-      "preu": 2.49,
+      "preu": 2.15,
       "unitat": "kg",
       "producte": "Taronja 1 u."
     },
