@@ -1,10 +1,10 @@
 {
-  "actualitzat": "2026-11-23",
+  "actualitzat": "2026-11-30",
   "mercadona": {
     "salmo": {
       "preu": 20.0,
       "unitat": "kg",
-      "producte": "Rodaja de salmón"
+      "producte": "Filete de salmón"
     },
     "llenguado": {
       "preu": 35.0,
@@ -43,7 +43,7 @@
       "producte": "Tomates cherry"
     },
     "enciam_iceberg": {
-      "preu": 1.05,
+      "preu": 0.9,
       "unitat": "ud",
       "producte": "Lechuga Iceberg"
     },
@@ -87,10 +87,10 @@
     "sindria": null
   },
   "dates": {
-    "mercadona": "2026-11-23",
-    "aldi": "2026-11-23",
-    "bonarea": "2026-11-23",
-    "esclat": "2026-11-23"
+    "mercadona": "2026-11-30",
+    "aldi": "2026-11-30",
+    "bonarea": "2026-11-30",
+    "esclat": "2026-11-30"
   },
   "aldi": {
     "salmo": null,
@@ -98,26 +98,30 @@
     "lluc": null,
     "rap": null,
     "pollastre": null,
-    "hamburguesa_vedella": {
-      "preu": 9.1,
-      "unitat": "kg",
-      "producte": "Burger meat picada de vacuno"
-    },
+    "hamburguesa_vedella": null,
     "hamburguesa_pollastre": null,
     "tomaquet_pera": null,
     "tomaquet_cherry": null,
     "enciam_iceberg": null,
     "pebrot_vermell": null,
     "pebrot_verd": null,
-    "carbasso": null,
-    "pastanaga": null,
-    "platan": null,
-    "kiwi": {
-      "preu": 2.84,
+    "carbasso": {
+      "preu": 1.09,
       "unitat": "kg",
-      "producte": "Kiwi"
+      "producte": "Calabacín"
     },
-    "taronja": null,
+    "pastanaga": {
+      "preu": 0.89,
+      "unitat": "kg",
+      "producte": "Zanahoria"
+    },
+    "platan": null,
+    "kiwi": null,
+    "taronja": {
+      "preu": 1.1,
+      "unitat": "kg",
+      "producte": "Naranjas"
+    },
     "maduixa": null,
     "pressec": null,
     "sindria": null
@@ -128,17 +132,17 @@
     "lluc": null,
     "rap": null,
     "pollastre": {
-      "preu": 6.45,
+      "preu": 6.25,
       "unitat": "kg",
       "producte": "Pechuga de pollo amarillo entera"
     },
     "hamburguesa_vedella": {
-      "preu": 11.79,
+      "preu": 11.89,
       "unitat": "kg",
       "producte": "Hamburguesa extra de ternera 2 u."
     },
     "hamburguesa_pollastre": {
-      "preu": 7.42,
+      "preu": 7.46,
       "unitat": "kg",
       "producte": "Hamburguesa extra de pollo 4 u."
     },
@@ -148,7 +152,7 @@
       "producte": "Tomate pera"
     },
     "tomaquet_cherry": {
-      "preu": 7.4,
+      "preu": 6.36,
       "unitat": "kg",
       "producte": "Tomate cherry"
     },
@@ -168,7 +172,7 @@
       "producte": "Pimiento verde"
     },
     "carbasso": {
-      "preu": 2.8,
+      "preu": 2.9,
       "unitat": "kg",
       "producte": "Calabacín"
     },
@@ -203,7 +207,7 @@
       "producte": "MARINERAS FRESKIBO Hamburguesa de salmó en safata de 2 unitats"
     },
     "llenguado": {
-      "preu": 25.99,
+      "preu": 23.99,
       "unitat": "kg",
       "producte": "Llenguado europeu"
     },
@@ -213,7 +217,7 @@
       "producte": "MARINERAS FRESKIBO Hamburguesa de lluç i gambes en safata de 4 unitats"
     },
     "rap": {
-      "preu": 14.99,
+      "preu": 12.99,
       "unitat": "kg",
       "producte": "Rap sencer"
     },
@@ -223,11 +227,7 @@
       "producte": "BONPREU Pit de pollastre al buit"
     },
     "hamburguesa_vedella": null,
-    "hamburguesa_pollastre": {
-      "preu": 11.98,
-      "unitat": "kg",
-      "producte": "BONPREU Hamburguesa de pollastre amb espinacs"
-    },
+    "hamburguesa_pollastre": null,
     "tomaquet_pera": null,
     "tomaquet_cherry": null,
     "enciam_iceberg": null,
