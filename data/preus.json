@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-11-30",
+  "actualitzat": "2026-12-07",
   "mercadona": {
     "salmo": {
       "preu": 20.0,
@@ -33,7 +33,7 @@
       "producte": "Burger de pollo"
     },
     "tomaquet_pera": {
-      "preu": 2.2,
+      "preu": 2.0,
       "unitat": "kg",
       "producte": "Tomate pera"
     },
@@ -68,17 +68,17 @@
       "producte": "Zanahorias"
     },
     "platan": {
-      "preu": 3.2,
+      "preu": 2.95,
       "unitat": "kg",
       "producte": "Plátano de Canarias IGP"
     },
     "kiwi": {
-      "preu": 4.55,
+      "preu": 3.25,
       "unitat": "kg",
       "producte": "Kiwis verdes"
     },
     "taronja": {
-      "preu": 1.0,
+      "preu": 0.95,
       "unitat": "kg",
       "producte": "Naranjas"
     },
@@ -87,10 +87,10 @@
     "sindria": null
   },
   "dates": {
-    "mercadona": "2026-11-30",
-    "aldi": "2026-11-30",
-    "bonarea": "2026-11-30",
-    "esclat": "2026-11-30"
+    "mercadona": "2026-12-07",
+    "aldi": "2026-12-07",
+    "bonarea": "2026-12-07",
+    "esclat": "2026-12-07"
   },
   "aldi": {
     "salmo": null,
@@ -98,30 +98,22 @@
     "lluc": null,
     "rap": null,
     "pollastre": null,
-    "hamburguesa_vedella": null,
+    "hamburguesa_vedella": {
+      "preu": 12.97,
+      "unitat": "kg",
+      "producte": "Burger meat de vacuno angus"
+    },
     "hamburguesa_pollastre": null,
     "tomaquet_pera": null,
     "tomaquet_cherry": null,
     "enciam_iceberg": null,
     "pebrot_vermell": null,
     "pebrot_verd": null,
-    "carbasso": {
-      "preu": 1.09,
-      "unitat": "kg",
-      "producte": "Calabacín"
-    },
-    "pastanaga": {
-      "preu": 0.89,
-      "unitat": "kg",
-      "producte": "Zanahoria"
-    },
+    "carbasso": null,
+    "pastanaga": null,
     "platan": null,
     "kiwi": null,
-    "taronja": {
-      "preu": 1.1,
-      "unitat": "kg",
-      "producte": "Naranjas"
-    },
+    "taronja": null,
     "maduixa": null,
     "pressec": null,
     "sindria": null
@@ -137,7 +129,7 @@
       "producte": "Pechuga de pollo amarillo entera"
     },
     "hamburguesa_vedella": {
-      "preu": 11.89,
+      "preu": 11.94,
       "unitat": "kg",
       "producte": "Hamburguesa extra de ternera 2 u."
     },
@@ -147,7 +139,7 @@
       "producte": "Hamburguesa extra de pollo 4 u."
     },
     "tomaquet_pera": {
-      "preu": 3.35,
+      "preu": 3.15,
       "unitat": "kg",
       "producte": "Tomate pera"
     },
@@ -172,7 +164,7 @@
       "producte": "Pimiento verde"
     },
     "carbasso": {
-      "preu": 2.9,
+      "preu": 3.55,
       "unitat": "kg",
       "producte": "Calabacín"
     },
@@ -182,17 +174,17 @@
       "producte": "Zanahoria"
     },
     "platan": {
-      "preu": 3.2,
+      "preu": 2.95,
       "unitat": "kg",
       "producte": "Plátano de Canarias"
     },
     "kiwi": {
-      "preu": 5.75,
+      "preu": 4.25,
       "unitat": "kg",
       "producte": "Kiwi green bandeja"
     },
     "taronja": {
-      "preu": 1.55,
+      "preu": 1.45,
       "unitat": "kg",
       "producte": "Naranja malla"
     },
@@ -202,19 +194,19 @@
   },
   "esclat": {
     "salmo": {
-      "preu": 18.69,
+      "preu": 17.44,
       "unitat": "kg",
       "producte": "MARINERAS FRESKIBO Hamburguesa de salmó en safata de 2 unitats"
     },
     "llenguado": {
-      "preu": 23.99,
+      "preu": 24.99,
       "unitat": "kg",
       "producte": "Llenguado europeu"
     },
     "lluc": {
-      "preu": 15.59,
+      "preu": 16.61,
       "unitat": "kg",
-      "producte": "MARINERAS FRESKIBO Hamburguesa de lluç i gambes en safata de 4 unitats"
+      "producte": "Mini hamburguesa de Lluç"
     },
     "rap": {
       "preu": 12.99,
@@ -222,9 +214,9 @@
       "producte": "Rap sencer"
     },
     "pollastre": {
-      "preu": 6.99,
+      "preu": 6.2,
       "unitat": "kg",
-      "producte": "BONPREU Pit de pollastre al buit"
+      "producte": "BONPREU Pit de pollastre"
     },
     "hamburguesa_vedella": null,
     "hamburguesa_pollastre": null,
@@ -242,18 +234,18 @@
       "unitat": "kg",
       "producte": "Carbassó  1 u."
     },
-    "pastanaga": null,
-    "platan": {
-      "preu": 3.19,
+    "pastanaga": {
+      "preu": 1.45,
       "unitat": "kg",
-      "producte": "LA COLLITA Plàtan de Canàries IGP 1 u."
+      "producte": "Pastanaga 1 u."
     },
-    "kiwi": null,
-    "taronja": {
-      "preu": 2.15,
+    "platan": null,
+    "kiwi": {
+      "preu": 6.98,
       "unitat": "kg",
-      "producte": "Taronja 1 u."
+      "producte": "ZESPRI Kiwi verd en safata de 500 g"
     },
+    "taronja": null,
     "maduixa": null,
     "pressec": null,
     "sindria": null
